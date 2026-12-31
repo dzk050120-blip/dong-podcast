@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>DONG研究日报播客·中文</title>
+    <link>https://dzk050120-blip.github.io/dong-podcast/</link>
+    <description>低氧训练、乳酸代谢与运动生理学论文的中文音频讲解</description>
+    <language>zh-cn</language>
+    <atom:link href="https://dzk050120-blip.github.io/dong-podcast/cn.xml" rel="self" type="application/rss+xml"/>
+    <itunes:author>DONG</itunes:author>
+    <itunes:owner><itunes:name>DONG</itunes:name><itunes:email>dzk0501@icloud.com</itunes:email></itunes:owner>
+    <itunes:image href="https://dzk050120-blip.github.io/dong-podcast/cover-cn.jpg"/>
+    <itunes:category text="Science"/>
+    <itunes:category text="Health &amp; Fitness"/>
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>低氧重复冲刺对自行车手有用吗</title>
+      <description>Muse和林悦讲低氧重复冲刺训练RSH与自行车表现：Faiss 2013、竹井2025、2026荟萃分析，以及与三组五次十秒冲刺实验设计的关系</description>
+      <enclosure url="https://muse.ai/podcasts/media/1502706439594762/be9f33d3-272c-4f47-9669-7a2c67044975/ep-bea37c04-7f41-4116-bac9-fd9aa1f70144.mp3" length="6570980" type="audio/mpeg"/>
+      <guid isPermaLink="false">dong-cn-2026-12-31-rsh</guid>
+      <pubDate>Thu, 31 Dec 2026 04:58:39 GMT</pubDate>
+      <itunes:duration>409</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>研究日报试听：糖原超量恢复靠颗粒变多</title>
+      <description>Muse和林悦精选2026年12月31日研究方向论文日报：糖原超量恢复、按摩与乳酸清除、碳酸氢钠重复冲刺、碳水补给感官瓶颈</description>
+      <enclosure url="https://muse.ai/podcasts/media/1502706439594762/be9f33d3-272c-4f47-9669-7a2c67044975/ep-6c1d291b-47cb-43e2-bd8d-cb595bc7ba54.mp3" length="7479140" type="audio/mpeg"/>
+      <guid isPermaLink="false">dong-cn-2026-12-31-digest</guid>
+      <pubDate>Thu, 31 Dec 2026 04:56:21 GMT</pubDate>
+      <itunes:duration>466</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>

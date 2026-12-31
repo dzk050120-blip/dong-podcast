@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>DONG Research Digest Podcast</title>
+    <link>https://dzk050120-blip.github.io/dong-podcast/</link>
+    <description>English audio briefings on hypoxia training, lactate metabolism and exercise physiology papers</description>
+    <language>en</language>
+    <atom:link href="https://dzk050120-blip.github.io/dong-podcast/en.xml" rel="self" type="application/rss+xml"/>
+    <itunes:author>DONG</itunes:author>
+    <itunes:owner><itunes:name>DONG</itunes:name><itunes:email>dzk0501@icloud.com</itunes:email></itunes:owner>
+    <itunes:image href="https://dzk050120-blip.github.io/dong-podcast/cover-en.jpg"/>
+    <itunes:category text="Science"/>
+    <itunes:category text="Health &amp; Fitness"/>
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Does Hypoxia Sprint Training Help Cyclists</title>
+      <description>Muse and Aria explain repeated sprint training in hypoxia for cyclists: Faiss 2013, Takei 2025, the 2026 meta-analysis, and what it means for a three-set sprint experiment</description>
+      <enclosure url="https://muse.ai/podcasts/media/1502706439594762/b8fa966e-ed4e-4564-b9a8-6308e6357f0c/ep-ecc7a910-5fde-4cd3-a95d-f32bfc792d5f.mp3" length="8545508" type="audio/mpeg"/>
+      <guid isPermaLink="false">dong-en-2026-12-31-rsh</guid>
+      <pubDate>Thu, 31 Dec 2026 04:59:50 GMT</pubDate>
+      <itunes:duration>532</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Research Digest Trial: Glycogen Supercompensation</title>
+      <description>Muse and Aria explain the December 31 research digest in simple English: glycogen supercompensation, massage and lactate, sodium bicarbonate, and carbohydrate taste limits</description>
+      <enclosure url="https://muse.ai/podcasts/media/1502706439594762/b8fa966e-ed4e-4564-b9a8-6308e6357f0c/ep-5f28405a-75ab-4265-a640-97a5015c02e2.mp3" length="8027108" type="audio/mpeg"/>
+      <guid isPermaLink="false">dong-en-2026-12-31-digest</guid>
+      <pubDate>Thu, 31 Dec 2026 04:55:10 GMT</pubDate>
+      <itunes:duration>500</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
